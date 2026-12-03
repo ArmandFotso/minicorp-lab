@@ -1,0 +1,5 @@
+*.kdbx
+*.iso
+*.vmdk
+*.xml.bak
+secrets*
